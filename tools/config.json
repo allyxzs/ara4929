@@ -1,0 +1,33 @@
+{
+ "n": 4929,
+ "name": "Scandinavian Design Curator",
+ "function": "scandinavian design curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#7400b8",
+ "layout": "studio",
+ "port": 49290,
+ "defaults": [
+  40.0,
+  10.0,
+  2.0,
+  6.0
+ ],
+ "result": [
+  30.0,
+  5.0,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (scandinavian pieces)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 16 L96 92 H24 Z M60 44 L80 92 M60 44 L40 92\" fill=\"none\" stroke=\"#7400b8\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M18 104 h84\" stroke=\"#7400b8\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
